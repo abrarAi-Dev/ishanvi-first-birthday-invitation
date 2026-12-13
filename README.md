@@ -1,6 +1,6 @@
-# Ishanvi Turns ONE — Interactive Birthday Invitation
+# Ishaanvi Turns ONE — Interactive Birthday Invitation
 
-An interactive first-birthday invitation for Ishanvi, built for the Jalaneela Family.
+An interactive first-birthday invitation for Ishaanvi, built for the Jalaneela Family.
 
 Guests can tap to open the invitation, see flower rain and hear music, count down to the celebration, save the date to their calendar, swipe through photos, open the venue in Google Maps, and send wishes or RSVP on WhatsApp.
 
